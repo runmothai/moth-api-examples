@@ -1,0 +1,17 @@
+{
+  "name": "moth-api-examples",
+  "private": true,
+  "type": "module",
+  "description": "Small ready-to-run scripts for the Moth API: chat, images, video, music, models and the balance",
+  "scripts": {
+    "chat": "tsx typescript/chat.mts",
+    "image": "tsx typescript/image.mts",
+    "video": "tsx typescript/video.mts",
+    "song": "tsx typescript/song.mts",
+    "models": "tsx typescript/models.mts",
+    "balance": "tsx typescript/balance.mts"
+  },
+  "dependencies": { "openai": "^6.0.0" },
+  "devDependencies": { "tsx": "^4.19.0", "@types/node": "^22.0.0" },
+  "license": "MIT"
+}
